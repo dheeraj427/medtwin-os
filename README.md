@@ -2,7 +2,7 @@
 
 **MedTwin OS** is a real-time **Software-in-the-Loop (SIL) Digital Twin** dashboard designed to turn conventional ambulances into proactive, connected mobile ICUs. By monitoring vehicle diagnostics, medical life-support readiness, cabin isolation, and patient vitals simultaneously—and transmitting data ahead of arrival—MedTwin OS helps reduce preventable **5–10 minute delays** in emergency care.
 
-> **Live Demo:** `https://medtwin-os.vercel.app` *(update this URL after deploying to Vercel)*
+> **Live Demo:**(https://medtwin-os.vercel.app/)
 
 ---
 
